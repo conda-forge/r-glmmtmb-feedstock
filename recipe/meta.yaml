@@ -3,7 +3,7 @@
 
 package:
   name: r-glmmtmb
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 623c81cfe4b3c6825db15d44781eccf7a357cf15b423fe9f00459f52beeffbbd
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
