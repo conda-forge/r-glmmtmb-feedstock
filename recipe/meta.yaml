@@ -33,6 +33,7 @@ requirements:
     - r-numderiv                   # [build_platform != target_platform]
     - r-pbkrtest                   # [build_platform != target_platform]
     - r-reformulas >=0.2.0         # [build_platform != target_platform]
+    - r-rtmb                       # [build_platform != target_platform]
     - r-sandwich                   # [build_platform != target_platform]
     - {{ compiler('c') }}          # [not win]
     - {{ stdlib("c") }}            # [not win]
@@ -58,6 +59,7 @@ requirements:
     - r-numderiv
     - r-pbkrtest
     - r-reformulas >=0.2.0
+    - r-rtmb
     - r-sandwich
     - libgomp                      # [not osx]
     - llvm-openmp                  # [osx]
@@ -72,6 +74,7 @@ requirements:
     - r-numderiv
     - r-pbkrtest
     - r-reformulas >=0.2.0
+    - r-rtmb
     - r-sandwich
 
 test:
